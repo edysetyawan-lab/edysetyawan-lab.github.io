@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Progress, aims and publications of the Raja Ampat epaulette (walking) shark project, supported by the Pew Fellowship in Marine Conservation.">
+<meta property="og:title" content="Epaulette Shark Project">
+<meta property="og:description" content="Progress, aims and publications of the Raja Ampat epaulette (walking) shark project, supported by the Pew Fellowship in Marine Conservation.">
+<meta property="og:image" content="https://edysetyawan-lab.github.io/images/epaulette-walking.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A1C24'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23E39B68' text-anchor='middle'%3EES%3C/text%3E%3C/svg%3E">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<title>Epaulette Shark Project</title>
+<meta name="claude:search" content="Project page for research on Raja Ampat epaulette (walking) sharks. Opens with a dashboard of key numbers from a 2026 study: individuals identified, density by site, habitat use, sex ratio, size and growth. Below are project aims, a progress timeline, publications and field photos.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single scholarly column (max 72rem) bracketed by two dark "underwater" bands — the photo hero and the photography gallery. */
+:root{
+  --bg:#F3F6F6; --surface:#FFFFFF; --ink:#13232B; --muted:#56676E; --line:#D3DCDE;
+  --accent:#9A4A22;            /* epaulette-spot rust */
+  --accent-soft:#F2E4DA;
+  --ok:#2F6B4F; --ok-soft:#DDEDE4; --warn:#8A5A00; --warn-soft:#F6E9C9;
+  --deep:#0A1C24; --deep-fg:#E6EEF0; --deep-muted:#9FB3BA; --deep-accent:#E39B68;
+  --display:"Newsreader", "Iowan Old Style", Georgia, serif;
+  --body:"Public Sans", "Segoe UI", system-ui, sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --max:72rem;
+  --gutter-l:max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r:max(16px, env(safe-area-inset-right, 0px));
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C161B; --surface:#12212A; --ink:#E3EBED; --muted:#93A5AB; --line:#22353E;
+    --accent:#E39B68; --accent-soft:#2A1E17; --deep:#061217; --ok:#8FD1AE; --ok-soft:#173027; --warn:#E8C26A; --warn-soft:#30260F; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C161B; --surface:#12212A; --ink:#E3EBED; --muted:#93A5AB; --line:#22353E;
+  --accent:#E39B68; --accent-soft:#2A1E17; --deep:#061217; --ok:#8FD1AE; --ok-soft:#173027; --warn:#E8C26A; --warn-soft:#30260F; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:4.5rem}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+i.sp, .sp{font-style:italic}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,4vw,2.8rem);letter-spacing:-.01em}
+h3{font-size:1.35rem}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+.label{font:500 .72rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+section{padding-block:clamp(3.5rem,8vw,6rem)}
+.sec-head{display:grid;gap:.75rem;margin-bottom:2.5rem;max-width:44rem}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+/* ---------- header ---------- */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--deep)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--deep-fg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.75rem;flex-wrap:wrap}
+.brand{font:500 1.15rem/1 var(--display);color:var(--deep-fg);text-decoration:none;white-space:nowrap}
+.brand span{color:var(--deep-muted);font-size:.95rem}
+.nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+.nav a{color:var(--deep-muted);text-decoration:none;font-size:.9rem}
+.nav a:hover{color:var(--deep-fg)}
+@media (max-width:760px){
+  .top .wrap{padding-block:.6rem}
+  .nav{gap:.25rem 1rem;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:.15rem}
+  .nav a{white-space:nowrap;font-size:.85rem}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:var(--deep);color:var(--deep-fg);overflow:hidden;padding:0}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,18,23,.92) 0%,rgba(6,18,23,.7) 38%,rgba(6,18,23,0) 70%)}
+.hero .wrap{position:relative;z-index:1;padding-block:clamp(5rem,13vw,9.5rem) clamp(3.5rem,8vw,6rem)}
+.hero-text{max-width:34rem;display:grid;gap:1.4rem}
+.hero .label{color:var(--deep-accent)}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.6rem);letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--deep-accent)}
+.lede{font-size:1.15rem;color:var(--deep-fg);opacity:.92;max-width:31rem}
+.creds{display:flex;flex-wrap:wrap;gap:.5rem}
+.creds span{font:500 .78rem/1 var(--body);border:1px solid rgba(230,238,240,.28);padding:.5rem .7rem;border-radius:999px;color:var(--deep-fg)}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.75rem 1.15rem;border-radius:6px;font:600 .92rem/1 var(--body);text-decoration:none;border:1px solid transparent}
+.btn.primary{background:var(--deep-accent);color:#1A0E07}
+.btn.ghost{border-color:rgba(230,238,240,.35);color:var(--deep-fg)}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+@media (max-width:700px){
+  .hero img{position:relative;height:auto;aspect-ratio:16/10;object-position:78% 50%}
+  .hero::after{display:none}
+  .hero .wrap{padding-block:2rem 3rem}
+}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem)}
+.prose{display:grid;gap:1.1rem;max-width:40rem;font-size:1.06rem}
+.prose p:first-child{font:400 1.45rem/1.45 var(--display)}
+.facts{display:grid;gap:2rem;align-content:start}
+.facts dl{margin:0;display:grid;gap:.85rem}
+.facts .row{display:grid;grid-template-columns:4.5rem minmax(0,1fr);gap:.75rem;padding-top:.85rem;border-top:1px solid var(--line)}
+.facts dt{font:500 .85rem/1.5 var(--mono);color:var(--accent);font-variant-numeric:tabular-nums}
+.facts dd{margin:0;font-size:.95rem}
+.facts dd small{display:block;color:var(--muted);font-size:.85rem}
+@media (max-width:820px){.about-grid{grid-template-columns:1fr}}
+
+/* ---------- findings ---------- */
+.findings{background:var(--surface);border-block:1px solid var(--line)}
+.find-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,3vw,2.5rem)}
+.find{display:grid;gap:.8rem;align-content:start;border-top:2px solid var(--accent);padding-top:1.25rem}
+.find p{color:var(--muted)}
+.find a.ref{font:500 .8rem/1.4 var(--mono)}
+@media (max-width:820px){.find-grid{grid-template-columns:1fr}}
+
+/* ---------- research ---------- */
+.species{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.sp-card{background:var(--bg);padding:1.5rem;display:grid;gap:.5rem;align-content:start}
+.sp-card .bin{font:italic 400 1.02rem/1.3 var(--display);color:var(--accent)}
+.sp-card p{color:var(--muted);font-size:.93rem}
+.methods{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem;align-items:center}
+.methods span.tag{font:500 .8rem/1 var(--body);background:var(--accent-soft);color:var(--ink);padding:.5rem .75rem;border-radius:4px}
+@media (max-width:900px){.species{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.species{grid-template-columns:1fr}}
+
+/* ---------- lab ---------- */
+.lab{background:var(--surface);border-block:1px solid var(--line)}
+.lab-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+.lab-grid figure{margin:0}
+.lab-grid figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.lab-grid figcaption{font-size:.82rem;color:var(--muted);margin-top:.6rem}
+.lab-body{display:grid;gap:1.25rem}
+.lab-body ul{margin:0;padding-left:1.1rem;display:grid;gap:.45rem}
+.callout{border-left:2px solid var(--accent);padding:.25rem 0 .25rem 1rem;color:var(--muted)}
+@media (max-width:820px){.lab-grid{grid-template-columns:1fr}}
+
+/* ---------- publications ---------- */
+.pub-tools{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{font:500 .85rem/1 var(--body);background:transparent;color:var(--muted);border:0;padding:.65rem .95rem;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.profiles{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.9rem}
+ol.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pubs li{display:grid;grid-template-columns:4rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.pubs .yr{font:500 .9rem/1.6 var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.pubs .t{font:400 1.12rem/1.4 var(--display);display:block;margin-bottom:.2rem;color:var(--ink)}
+.pubs .a{font-size:.88rem;color:var(--muted)}
+.pubs .a b{color:var(--ink);font-weight:600}
+.pubs .j{font-size:.88rem}
+.pubs .j a{font-family:var(--mono);font-size:.8rem;word-break:break-all}
+.pubs li[hidden]{display:none}
+details.more{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem}
+details.more summary{cursor:pointer;font:400 1.35rem/1.3 var(--display);padding:.5rem 0}
+details.more ul{margin:1rem 0 0;padding-left:1.1rem;display:grid;gap:.7rem;font-size:.93rem;color:var(--muted)}
+.lang{font:500 .68rem/1 var(--mono);border:1px solid var(--line);padding:.2rem .35rem;border-radius:3px;margin-right:.4rem;color:var(--muted);vertical-align:2px}
+@media (max-width:560px){.pubs li{grid-template-columns:1fr;gap:.2rem}}
+
+/* ---------- photography ---------- */
+.photo{background:var(--deep);color:var(--deep-fg)}
+.photo .label{color:var(--deep-accent)}
+.photo .sec-head p{color:var(--deep-muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:dense;gap:.6rem}
+.gallery button{all:unset;cursor:zoom-in;position:relative;overflow:hidden;border-radius:3px;aspect-ratio:3/2;background:#0E2730}
+.gallery button:focus-visible{outline:2px solid var(--deep-accent);outline-offset:2px}
+.gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gallery button:hover img{transform:scale(1.03)}
+.gallery .big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+.gallery .wide{grid-column:span 2;aspect-ratio:auto}
+@media (prefers-reduced-motion: reduce){.gallery img{transition:none}}
+@media (max-width:700px){
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gallery .big{grid-row:span 1;aspect-ratio:16/9}
+  .gallery .wide{grid-column:span 1;aspect-ratio:3/2}
+}
+.credit{margin-top:1.25rem;font-size:.82rem;color:var(--deep-muted)}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);width:100%;color:var(--deep-fg)}
+dialog.lb::backdrop{background:rgba(3,10,13,.92)}
+.lb figure{margin:0;display:grid;gap:.75rem}
+.lb img{max-height:80vh;width:auto;margin:0 auto;border-radius:3px}
+.lb figcaption{text-align:center;font-size:.92rem;color:var(--deep-muted);padding:0 3rem}
+.lb .ctrl{position:fixed;top:50%;transform:translateY(-50%);background:rgba(10,28,36,.7);color:#E6EEF0;border:1px solid rgba(230,238,240,.25);width:2.75rem;height:2.75rem;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.lb .prev{left:max(12px,env(safe-area-inset-left,0px))}
+.lb .next{right:max(12px,env(safe-area-inset-right,0px))}
+.lb .close{top:calc(14px + env(safe-area-inset-top,0px));transform:none;right:max(12px,env(safe-area-inset-right,0px))}
+
+/* ---------- contact / footer ---------- */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+.contact-grid h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+.mail{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin-top:1.5rem}
+.mail code{font:500 1.05rem/1.2 var(--mono);background:var(--surface);border:1px solid var(--line);padding:.75rem 1rem;border-radius:6px;user-select:all;word-break:break-all}
+.mail button{font:600 .88rem/1 var(--body);padding:.8rem 1rem;border-radius:6px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.links{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.links li{border-bottom:1px solid var(--line)}
+.links a{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;text-decoration:none;color:var(--ink)}
+.links a span:last-child{color:var(--muted);font:400 .82rem/1.6 var(--mono)}
+.links a:hover span:first-child{color:var(--accent)}
+@media (max-width:820px){.contact-grid{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding-block:2rem;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+/* ---------- research programs ---------- */
+.programs{display:grid;border-top:1px solid var(--line)}
+.prog{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(1.25rem,4vw,3.5rem);padding-block:2.25rem;border-bottom:1px solid var(--line)}
+.prog-id{display:grid;gap:.45rem;align-content:start}
+.prog-id .bin{font:italic 400 1.05rem/1.3 var(--display);color:var(--accent)}
+.prog-id .where{font:500 .78rem/1.4 var(--mono);color:var(--muted);letter-spacing:.04em}
+.status{justify-self:start;font:600 .72rem/1 var(--body);padding:.4rem .6rem;border-radius:999px;background:var(--accent-soft);color:var(--ink);margin-top:.35rem}
+.prog-body{display:grid;gap:1rem;max-width:44rem}
+.prog-body > p{color:var(--ink)}
+.papers{list-style:none;margin:.25rem 0 0;padding:0;display:grid;gap:.6rem}
+.papers li{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:.75rem;font-size:.9rem;line-height:1.5}
+.papers .yr{font:500 .82rem/1.6 var(--mono);color:var(--muted);font-variant-numeric:tabular-nums}
+.papers a{color:var(--ink);text-decoration-color:var(--line)}
+.papers a:hover{color:var(--accent);text-decoration-color:currentColor}
+.role{font:500 .66rem/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:.2rem .35rem;margin-left:.35rem;vertical-align:1px;white-space:nowrap}
+.role.lead{color:var(--accent);border-color:currentColor}
+.papers-h{font:500 .72rem/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.also{margin-top:2rem;color:var(--muted);font-size:.93rem;max-width:52rem}
+.method-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.5rem 2rem;margin-top:1rem}
+@media (max-width:1000px){.method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.method-grid{grid-template-columns:1fr}}
+.method-grid h3{font-size:1.1rem;margin-bottom:.35rem}
+.method-grid p{font-size:.9rem;color:var(--muted)}
+.proj-list{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.proj-list li{border-bottom:1px solid var(--line)}
+.proj-list a{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;text-decoration:none;color:var(--ink)}
+.proj-list a span:last-child{font:400 .8rem/1.6 var(--mono);color:var(--muted);text-align:right}
+.proj-list a:hover span:first-child{color:var(--accent)}
+@media (max-width:820px){.prog{grid-template-columns:1fr}}
+@media (max-width:480px){.proj-list a{flex-direction:column;gap:.1rem}.proj-list a span:last-child{text-align:left}}
+
+.proj-link{font:600 .85rem/1.4 var(--body);margin-top:.5rem;justify-self:start}
+.nav a[aria-current="page"]{color:var(--deep-fg);text-decoration:underline;text-decoration-color:var(--deep-accent);text-underline-offset:.5em}
+
+/* ---------- project pages ---------- */
+.p-hero{position:relative;background:var(--deep);color:var(--deep-fg);padding:0;overflow:hidden}
+.p-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.p-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,18,23,.95) 0%,rgba(6,18,23,.55) 55%,rgba(6,18,23,.15) 100%)}
+.p-hero .wrap{position:relative;z-index:1;padding-block:clamp(7rem,16vw,11rem) clamp(2.5rem,5vw,3.5rem);display:grid;gap:1rem}
+.p-hero .label{color:var(--deep-accent)}
+.p-hero h1{font-size:clamp(2.4rem,5.5vw,4rem);letter-spacing:-.02em;max-width:48rem}
+.p-hero .lede{max-width:40rem}
+.crumb{font-size:.85rem;color:var(--deep-muted)}
+.crumb a{color:var(--deep-muted)}
+.stats-band{border-block:1px solid var(--line);background:var(--surface)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:1.5rem 1.25rem;border-left:1px solid var(--line);display:grid;gap:.35rem;align-content:start}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{font:400 clamp(1.9rem,3.5vw,2.6rem)/1 var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{font-size:.88rem;color:var(--muted)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(2rem,5vw,4rem);align-items:start}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+.aims{list-style:none;margin:0;padding:0;display:grid;gap:1rem;counter-reset:aim}
+.aims li{display:grid;grid-template-columns:2.25rem minmax(0,1fr);gap:.75rem;counter-increment:aim}
+.aims li::before{content:counter(aim);font:500 .85rem/1.9 var(--mono);color:var(--accent)}
+.aims b{display:block;font-weight:600}
+.aims span{color:var(--muted);font-size:.94rem}
+.timeline{list-style:none;margin:0;padding:0;border-left:1px solid var(--line);display:grid;gap:0}
+.timeline li{position:relative;padding:0 0 1.75rem 1.5rem;display:grid;gap:.3rem}
+.timeline li::before{content:"";position:absolute;left:-5px;top:.45rem;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--muted)}
+.timeline li.done::before{background:var(--ok);border-color:var(--ok)}
+.timeline li.now::before{background:var(--warn);border-color:var(--warn)}
+.timeline .when{font:500 .8rem/1.4 var(--mono);color:var(--muted);font-variant-numeric:tabular-nums;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.timeline h3{font-size:1.15rem}
+.timeline p{color:var(--muted);font-size:.94rem;max-width:42rem}
+.pill{font:600 .66rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;padding:.3rem .5rem;border-radius:999px}
+.pill.done{background:var(--ok-soft);color:var(--ok)}
+.pill.now{background:var(--warn-soft);color:var(--warn)}
+.pill.next{background:var(--line);color:var(--ink)}
+.legend{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.side{display:grid;gap:2rem;align-content:start}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.5rem;display:grid;gap:.75rem}
+.box h3{font-size:1.15rem}
+.box ul{margin:0;padding-left:1.1rem;display:grid;gap:.4rem;font-size:.93rem}
+.box p{font-size:.93rem;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.6rem}
+.strip img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:3px}
+.strip-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:700px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip-3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.updates{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.updates li{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.updates .yr{font:500 .82rem/1.6 var(--mono);color:var(--muted)}
+@media (max-width:560px){.updates li{grid-template-columns:1fr;gap:.2rem}}
+.p-section-alt{background:var(--surface);border-block:1px solid var(--line)}
+
+/* ---------- species dashboard ---------- */
+:root{--sf:#9A4A22;--sm:#00789E;--bar:#9A4A22;--track:#E6ECED}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--sf:#C97A45;--sm:#1FA6D1;--bar:#D98A55;--track:#1B2F38}}
+:root[data-theme="dark"]{--sf:#C97A45;--sm:#1FA6D1;--bar:#D98A55;--track:#1B2F38}
+.dash{background:var(--surface);border-bottom:1px solid var(--line);padding-block:clamp(2.5rem,6vw,4rem)}
+.dash-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 2rem;margin-bottom:1.75rem}
+.dash-head h2{font-size:clamp(1.7rem,3.4vw,2.3rem)}
+.dash-head .src{font-size:.82rem;color:var(--muted);max-width:26rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.75rem}
+.chip{font:600 .74rem/1 var(--body);padding:.45rem .65rem;border-radius:999px;border:1px solid var(--line);color:var(--ink)}
+.chip.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.chip.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.kpi{padding:1.25rem 1.25rem 1.35rem;display:grid;gap:.3rem;align-content:start;border-left:1px solid var(--line);border-top:1px solid var(--line)}
+.kpi:nth-child(3n+1){border-left:0}.kpi:nth-child(-n+3){border-top:0}
+.kpi b{font:400 clamp(2rem,4vw,2.7rem)/1 var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.kpi b small{font-size:.5em;color:var(--muted);margin-left:.15em}
+.kpi .k{font-weight:600;font-size:.92rem}
+.kpi .d{font-size:.84rem;color:var(--muted)}
+@media (max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi{border-left:1px solid var(--line)!important;border-top:1px solid var(--line)!important}.kpi:nth-child(2n+1){border-left:0!important}.kpi:nth-child(-n+2){border-top:0!important}}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+@media (max-width:820px){.panels{grid-template-columns:1fr}}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1.25rem 1.25rem 1.1rem;display:grid;gap:.9rem;align-content:start;min-width:0}
+.panel h3{font-size:1.12rem}
+.panel .note{font-size:.82rem;color:var(--muted)}
+.bars{display:grid;gap:.15rem;margin:0;padding:0;list-style:none}
+.bars li{display:grid;grid-template-columns:7.5rem minmax(0,1fr) 4.6rem;align-items:center;gap:.75rem;padding:.3rem .35rem;border-radius:4px;font-size:.88rem;cursor:default}
+.bars li:hover,.bars li:focus{background:var(--track);outline:none}
+.bars .blab{color:var(--ink)}
+.bars .trk{height:10px;position:relative}
+.bars .fill{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.bars .val{font:500 .8rem/1 var(--mono);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.bars li.hl .blab{font-weight:600}
+@media (max-width:420px){.bars li{grid-template-columns:6rem minmax(0,1fr) 4rem;gap:.5rem}}
+.sexbar{display:flex;gap:2px;height:14px}
+.sexbar span{display:block;height:100%}
+.sexbar .f{background:var(--sf);border-radius:4px 0 0 4px}
+.sexbar .m{background:var(--sm);border-radius:0 4px 4px 0}
+.sexkey{display:flex;justify-content:space-between;gap:1rem;font-size:.86rem}
+.sexkey i{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.4rem;vertical-align:-1px}
+.sfacts{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem 1.25rem}
+.sfacts div{display:grid;gap:.15rem;border-top:1px solid var(--line);padding-top:.6rem}
+.sfacts dt{font-size:.8rem;color:var(--muted)}
+.sfacts dd{margin:0;font:400 1.25rem/1.2 var(--display);font-variant-numeric:tabular-nums}
+.sfacts dd small{font:400 .8rem/1.3 var(--body);color:var(--muted);display:block}
+.effort{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:1rem;font-size:.86rem;color:var(--muted)}
+.effort b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+details.data{font-size:.84rem}
+details.data summary{cursor:pointer;color:var(--accent)}
+.tbl{overflow-x:auto;margin-top:.6rem}
+.tbl table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{padding:.4rem .5rem;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl th{font-weight:600;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Edy Setyawan <span>PhD</span></a>
+    <nav class="nav" aria-label="Site">
+      <a href="index.html#research">Research</a>
+      <a href="index.html#lab">Lab</a>
+      <a href="epaulette.html" aria-current="page">Epaulette sharks</a>
+      <a href="manta.html">Manta rays</a>
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#photography">Photography</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+
+<section class="p-hero" aria-label="Project introduction">
+  <img src="images/epaulette-walking.jpg" style="object-position:50% 72%" alt="Spotted epaulette shark walking across white sand at night" fetchpriority="high">
+  <div class="wrap">
+    <p class="crumb"><a href="index.html">Home</a> / Projects</p>
+    <p class="label">Pew Fellowship in Marine Conservation · 2025–2028</p>
+    <h1>Raja Ampat's walking sharks</h1>
+    <p class="lede">Studying the abundance, movements, genetics and habitat of the endemic epaulette sharks of Raja Ampat and the Bird's Head Seascape, so they can be protected before they are lost.</p>
+  </div>
+</section>
+
+<section class="dash" id="dashboard" aria-labelledby="dash-h">
+  <div class="wrap">
+    <div class="dash-head">
+      <div>
+        <p class="label">By the numbers · Dampier Strait, Feb 2024 – Apr 2025</p>
+        <h2 id="dash-h">Raja Ampat epaulette sharks at a glance</h2>
+        <div class="chips"><span class="chip warn">IUCN Red List: Near Threatened (2021)</span><span class="chip ok">Fully protected in Indonesia since 2023</span><span class="chip">Endemic to Raja Ampat</span></div>
+      </div>
+      <p class="src">Source: Setyawan et al. (2026), <a href="https://doi.org/10.3389/frish.2026.1820382" target="_blank" rel="noopener"><i>Frontiers in Fish Science</i> 4, 1820382</a>. Hover over a bar for details.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi"><b>736</b><span class="k">individual sharks identified</span><span class="d">from 1,191 sightings, by spot pattern and PIT tags</span></div>
+      <div class="kpi"><b>2,462<small>/km²</small></b><span class="k">peak density, Sawinggrai</span><span class="d">the highest recorded for any <i class="sp">Hemiscyllium</i> species</span></div>
+      <div class="kpi"><b>1.29<small>: 1</small></b><span class="k">females to males</span><span class="d">415 females and 321 males, a significantly female-biased population</span></div>
+      <div class="kpi"><b>0</b><span class="k">moves between sites</span><span class="d">sharks are highly resident; maximum net displacement was 475 m</span></div>
+      <div class="kpi"><b>451<small>days</small></b><span class="k">longest resighting span</span><span class="d">256 sharks (35%) were seen more than once</span></div>
+      <div class="kpi"><b>56.6<small>cm</small></b><span class="k">length at maturity, females</span><span class="d">56.4 cm for males, with no difference between the sexes</span></div>
+    </div>
+
+    <div class="panels">
+      <div class="panel">
+        <h3>Where they were seen</h3>
+        <p class="note">Share of 1,191 sightings by habitat.</p>
+          <ul class="bars" aria-label="Sightings by habitat">
+          <li tabindex="0" title="Seagrass: 862 of 1,191 sightings (72.4%)"><span class="blab">Seagrass</span><span class="trk"><span class="fill" style="width:72.4%"></span></span><span class="val">72.4%</span></li>
+          <li tabindex="0" title="Coral reef: 158 sightings (13.3%)"><span class="blab">Coral reef</span><span class="trk"><span class="fill" style="width:13.3%"></span></span><span class="val">13.3%</span></li>
+          <li tabindex="0" title="Intertidal beach rock: 98 sightings (8.2%)"><span class="blab">Beach rock</span><span class="trk"><span class="fill" style="width:8.2%"></span></span><span class="val">8.2%</span></li>
+          <li tabindex="0" title="Rubble: 32 sightings (2.7%)"><span class="blab">Rubble</span><span class="trk"><span class="fill" style="width:2.7%"></span></span><span class="val">2.7%</span></li>
+          <li tabindex="0" title="Mangrove: 23 sightings (1.9%)"><span class="blab">Mangrove</span><span class="trk"><span class="fill" style="width:1.9%"></span></span><span class="val">1.9%</span></li>
+          <li tabindex="0" title="Sand: 18 sightings (1.5%)"><span class="blab">Sand</span><span class="trk"><span class="fill" style="width:1.5%"></span></span><span class="val">1.5%</span></li>
+          </ul>
+      </div>
+      <div class="panel">
+        <h3>How dense they are</h3>
+        <p class="note">Sharks per km² of shallow habitat surveyed at each site.</p>
+          <ul class="bars" aria-label="Density by site">
+          <li class="hl" tabindex="0" title="Sawinggrai (Gam): 32 sharks in 0.013 km², 2,462 per km²"><span class="blab">Sawinggrai</span><span class="trk"><span class="fill" style="width:100.0%"></span></span><span class="val">2,462</span></li>
+          <li tabindex="0" title="Arborek: 602 sharks in 0.290 km², 2,076 per km²"><span class="blab">Arborek</span><span class="trk"><span class="fill" style="width:84.3%"></span></span><span class="val">2,076</span></li>
+          <li tabindex="0" title="Kurkapa (Mansuar): 36 sharks in 0.032 km², 1,125 per km²"><span class="blab">Kurkapa</span><span class="trk"><span class="fill" style="width:45.7%"></span></span><span class="val">1,125</span></li>
+          <li tabindex="0" title="Saupapir (Fam): 26 sharks in 0.025 km², 1,040 per km²"><span class="blab">Saupapir</span><span class="trk"><span class="fill" style="width:42.2%"></span></span><span class="val">1,040</span></li>
+          <li tabindex="0" title="Yensawai (Batanta): 30 sharks in 0.042 km², 714 per km²"><span class="blab">Yensawai</span><span class="trk"><span class="fill" style="width:29.0%"></span></span><span class="val">714</span></li>
+          <li tabindex="0" title="Sauwandarek (Mansuar): 10 sharks in 0.030 km², 333 per km²"><span class="blab">Sauwandarek</span><span class="trk"><span class="fill" style="width:13.5%"></span></span><span class="val">333</span></li>
+          </ul>
+        <details class="data"><summary>Show site data table</summary>
+          <div class="tbl"><table>
+            <thead><tr><th>Site</th><th>Surveys</th><th>Sharks</th><th>Area (km²)</th><th>Per km²</th></tr></thead>
+            <tbody>
+              <tr><td>Arborek</td><td>55</td><td>602</td><td>0.290</td><td>2,076</td></tr>
+              <tr><td>Kurkapa</td><td>2</td><td>36</td><td>0.032</td><td>1,125</td></tr>
+              <tr><td>Saupapir</td><td>2</td><td>26</td><td>0.025</td><td>1,040</td></tr>
+              <tr><td>Sauwandarek</td><td>1</td><td>10</td><td>0.030</td><td>333</td></tr>
+              <tr><td>Sawinggrai</td><td>2</td><td>32</td><td>0.013</td><td>2,462</td></tr>
+              <tr><td>Yensawai</td><td>2</td><td>30</td><td>0.042</td><td>714</td></tr>
+              <tr><td>All sites</td><td>64</td><td>736</td><td></td><td>mean 1,300</td></tr>
+            </tbody>
+          </table></div>
+        </details>
+      </div>
+      <div class="panel">
+        <h3>Coral reefs work as nurseries</h3>
+        <p class="note">Predicted share of immature sharks in each habitat. Seagrass and sand held more adults.</p>
+          <ul class="bars" aria-label="Share of immature sharks by habitat">
+          <li class="hl" tabindex="0" title="Coral reef: 69.4% immature (95% CI 58.9–78.3%)"><span class="blab">Coral reef</span><span class="trk"><span class="fill" style="width:69.4%"></span></span><span class="val">69%</span></li>
+          <li tabindex="0" title="Intertidal beach rock: 64.6% immature (95% CI 52.3–75.2%)"><span class="blab">Beach rock</span><span class="trk"><span class="fill" style="width:64.6%"></span></span><span class="val">65%</span></li>
+          <li tabindex="0" title="Rubble: 63.0% immature (95% CI 43.8–78.8%)"><span class="blab">Rubble</span><span class="trk"><span class="fill" style="width:63.0%"></span></span><span class="val">63%</span></li>
+          <li tabindex="0" title="Seagrass: 53.5% immature (95% CI 49.3–57.7%)"><span class="blab">Seagrass</span><span class="trk"><span class="fill" style="width:53.5%"></span></span><span class="val">54%</span></li>
+          <li tabindex="0" title="Sand: 45.5% immature (95% CI 20.3–73.2%)"><span class="blab">Sand</span><span class="trk"><span class="fill" style="width:45.5%"></span></span><span class="val">46%</span></li>
+          </ul>
+      </div>
+      <div class="panel">
+        <h3>Size, growth and reproduction</h3>
+        <div>
+          <div class="sexbar" role="img" aria-label="415 females (56.4%) and 321 males (43.6%)"><span class="f" style="width:56.4%"></span><span class="m" style="width:43.6%"></span></div>
+          <div class="sexkey" style="margin-top:.45rem"><span><i style="background:var(--sf)"></i>Females 415 (56.4%)</span><span><i style="background:var(--sm)"></i>Males 321 (43.6%)</span></div>
+        </div>
+        <dl class="sfacts">
+          <div><dt>Total length</dt><dd>19.4–75.0 cm<small>mean 51.1 cm</small></dd></div>
+          <div><dt>Body mass</dt><dd>24–1,025 g<small>mean 413 g</small></dd></div>
+          <div><dt>Growth, immature vs mature</dt><dd>7.8 vs 2.8 cm/yr<small>young sharks grow almost three times faster</small></dd></div>
+          <div><dt>Asymptotic length</dt><dd>79.6 cm<small>growth coefficient K = 0.747 per year</small></dd></div>
+          <div><dt>Gravid females</dt><dd>63<small>15.2% of females carried egg cases</small></dd></div>
+          <div><dt>Peak sightings</dt><dd>October, ~23:00<small>38% of sightings were in October</small></dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="effort"><span><b>64</b> night surveys</span><span><b>~146</b> survey hours</span><span><b>6</b> sites in the Dampier Strait</span><span><b>503</b> sharks PIT-tagged</span><span><b>98%</b> of sightings were of resting sharks</span></div>
+  </div>
+</section>
+
+
+<section>
+  <div class="wrap two">
+    <div>
+      <div class="sec-head"><p class="label">About the project</p><h2>Small sharks with a very small world</h2></div>
+      <div class="prose">
+        <p>Epaulette sharks (<i class="sp">Hemiscyllium</i> spp.) walk across shallow reef flats and seagrass beds on their fins, hunting at night. Several species live only in the Bird's Head Seascape, including the Raja Ampat epaulette shark, <i class="sp">Hemiscyllium freycineti</i>.</p>
+        <p>Because they disperse so little, each local population is vulnerable to habitat loss and fishing, and could disappear without being replaced from elsewhere. They have also become a draw for night-dive tourism, which gives local communities a reason to protect them.</p>
+        <p>Before this project, almost nothing was known about their life history, numbers or movements. We are building that baseline and sharing it with the Raja Ampat MPA management authority so it can guide protection.</p>
+      </div>
+    </div>
+    <div class="side">
+      <div class="box">
+        <h3>Project aims</h3>
+        <ol class="aims">
+          <li><div><b>Abundance and life history</b><span>Population size, growth, sex ratios and residency from night surveys, photo-ID and PIT tags.</span></div></li>
+          <li><div><b>Movement and habitat use</b><span>Home ranges and fine-scale movement from biologging and passive acoustic tracking.</span></div></li>
+          <li><div><b>Connectivity</b><span>Population structure and gene flow between sites from genetic (SNP) data.</span></div></li>
+          <li><div><b>Distribution</b><span>Where the sharks occur across Raja Ampat, including new survey areas, supported by eDNA.</span></div></li>
+          <li><div><b>Management</b><span>Recommendations for the Raja Ampat MPA network, developed with its managers.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="p-section-alt" id="progress">
+  <div class="wrap two">
+    <div>
+      <div class="sec-head"><p class="label">Progress</p><h2>Where the project stands</h2></div>
+      <div class="legend"><span class="pill done">Done</span><span class="pill now">In progress</span><span class="pill next">Planned</span></div>
+      <ol class="timeline">
+        <li class="done"><span class="when">Oct 2025 <span class="pill done">Done</span></span><h3>Pew Fellowship begins</h3><p>The Pew Fellowship in Marine Conservation funds the project for three years.</p></li>
+        <li class="done"><span class="when">Feb 2024 – Apr 2025 <span class="pill done">Done</span></span><h3>Baseline surveys in the Dampier Strait</h3><p>64 night surveys at six sites identified 736 individual sharks by photo-ID and PIT tags, producing the first demographic, growth and spatial baseline for the species. <a href="#dashboard">See the key numbers</a>.</p></li>
+        <li class="done"><span class="when">May 2026 <span class="pill done">Done</span></span><h3>eDNA assay published</h3><p>A genus-specific eDNA metabarcoding assay can now detect epaulette sharks from water samples, validated in the field in Raja Ampat.</p></li>
+        <li class="done"><span class="when">Jun 2026 <span class="pill done">Done</span></span><h3>First life-history paper published</h3><p>The first assessment of life history and spatial ecology of <i class="sp">H. freycineti</i>, in <i>Frontiers in Fish Science</i>.</p></li>
+        <li class="done"><span class="when">Oct 2026 <span class="pill done">Done</span></span><h3>Year 1 report to Pew</h3><p>First-year results reported to The Pew Charitable Trusts.</p></li>
+        <li class="now"><span class="when">2026–2027 <span class="pill now">In progress</span></span><h3>Population genetics</h3><p>Analysing SNP data from 48 sharks at six sites to measure connectivity, population structure and gene flow.</p></li>
+        <li class="now"><span class="when">2026–2027 <span class="pill now">In progress</span></span><h3>Movement studies</h3><p>Two papers in preparation on biologging and passive acoustic tracking of Raja Ampat epaulette sharks.</p></li>
+        <li><span class="when">Dec 2026 – Jan 2027 <span class="pill next">Planned</span></span><h3>Stakeholder workshop</h3><p>Sharing results and developing management recommendations with the Raja Ampat MPA management authority.</p></li>
+        <li><span class="when">2027 <span class="pill next">Planned</span></span><h3>Wider distribution surveys</h3><p>Extending surveys south to Misool and the islands between the Dampier Strait and Misool.</p></li>
+      </ol>
+    </div>
+    <div class="side">
+      <div class="box">
+        <h3>Publications</h3>
+        <ul class="papers" style="padding:0">
+          <li><span class="yr">2026</span><span><a href="https://doi.org/10.3389/frish.2026.1820382" target="_blank" rel="noopener">First assessment of life history and spatial ecology of the endemic Raja Ampat epaulette shark (<i>Hemiscyllium freycineti</i>) in the Dampier Strait, Indonesia</a><span class="role lead">Lead author</span></span></li>
+          <li><span class="yr">2026</span><span><a href="https://doi.org/10.1002/edn3.70281" target="_blank" rel="noopener">Tracking fin-prints on reef flats: a genus-specific eDNA metabarcoding assay for epaulette sharks with field validation in Raja Ampat</a><span class="role">Co-author</span></span></li>
+        </ul>
+        <p>In preparation: population genetics, biologging and acoustic tracking.</p>
+      </div>
+      <div class="box">
+        <h3>Methods</h3>
+        <ul>
+          <li>Night surveys on reef flats and seagrass beds</li>
+          <li>Photo-identification from spot patterns</li>
+          <li>PIT tagging and recapture</li>
+          <li>Biologging and passive acoustic telemetry</li>
+          <li>SNP population genetics</li>
+          <li>Environmental DNA (eDNA)</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>Support and partners</h3>
+        <ul>
+          <li><a href="https://www.pew.org/en/projects/marine-fellows/fellows-directory/2025/edy--setyawan" target="_blank" rel="noopener">The Pew Charitable Trusts</a>, Pew Fellowship in Marine Conservation</li>
+          <li>Raja Ampat MPA management authority</li>
+          <li>Elasmobranch Institute Indonesia</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><p class="label">From the field</p><h2>Night work on the reef flats</h2></div>
+    <div class="strip">
+      <img src="images/epaulette-seagrass-night-sm.jpg" alt="Epaulette shark among seagrass at night" loading="lazy">
+      <img src="images/epaulette-split-level-sm.jpg" alt="Over-under view of an epaulette shark in shallow seagrass" loading="lazy">
+      <img src="images/epaulette-rubble-sm.jpg" alt="Epaulette shark on coral rubble showing its shoulder spot" loading="lazy">
+      <img src="images/epaulette-shallows-sm.jpg" alt="Epaulette shark among algae on a shallow reef flat" loading="lazy">
+    </div>
+    <p style="margin-top:1.5rem"><a href="index.html#photography">See the full photo gallery →</a></p>
+  </div>
+</section>
+
+<section class="p-section-alt">
+  <div class="wrap">
+    <div class="sec-head"><p class="label">Updates</p><h2>Project news</h2></div>
+    <ol class="updates">
+      <li><span class="yr">Oct 2026</span><span>Year 1 report submitted to The Pew Charitable Trusts. The stakeholder workshop with the Raja Ampat MPA management authority is scheduled for December 2026 or January 2027.</span></li>
+      <li><span class="yr">Jun 2026</span><span>Our first paper on the life history and spatial ecology of <i class="sp">H. freycineti</i> is out in <a href="https://doi.org/10.3389/frish.2026.1820382" target="_blank" rel="noopener">Frontiers in Fish Science</a>.</span></li>
+      <li><span class="yr">May 2026</span><span>The eDNA assay for epaulette sharks is published in <a href="https://doi.org/10.1002/edn3.70281" target="_blank" rel="noopener">Environmental DNA</a>.</span></li>
+      <li><span class="yr">Oct 2025</span><span>The project begins with support from the Pew Fellowship in Marine Conservation.</span></li>
+    </ol>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Edy Setyawan</span>
+    <span>Elasmobranch Institute Indonesia</span>
+  </div>
+</footer></body>
+</html>
